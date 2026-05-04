@@ -1,0 +1,51 @@
+# ── Large datasets (CICIDS2017 CSVs, ~663 GB) ──────────────────────────────
+data/
+*.csv
+
+# ── Trained models (too large for Git, ~101 GB) ────────────────────────────
+results/models/
+**results/models/
+*.pkl
+*.keras
+*.h5
+*.pt
+*.pth
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ─────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS / Editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Secrets / env vars ───────────────────────────────────────────────────────
+.env
+.env.*
+secrets.json
+
+# ── Logs / temp ──────────────────────────────────────────────────────────────
+*.log
+tmp/
+temp/

@@ -1,0 +1,42 @@
+{
+  "Random Forest": {
+    "binary": {
+      "train_time": 24.42398190498352
+    },
+    "multi": {
+      "train_time": 35.462769508361816
+    }
+  },
+  "XGBoost": {
+    "binary": {
+      "train_time": 6.527629137039185
+    },
+    "multi": {
+      "train_time": 67.37020134925842
+    }
+  },
+  "SVM": {
+    "binary": {
+      "train_time": 226.1042022705078
+    },
+    "multi": {
+      "train_time": 1333.2425284385681
+    }
+  },
+  "1D-CNN": {
+    "binary": {
+      "train_time": 81.68856596946716
+    },
+    "multi": {
+      "train_time": 157.16204404830933
+    }
+  },
+  "LSTM": {
+    "binary": {
+      "train_time": 2349.5975761413574
+    },
+    "multi": {
+      "train_time": 2445.0499856472015
+    }
+  }
+}
